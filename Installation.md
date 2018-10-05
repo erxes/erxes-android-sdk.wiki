@@ -56,3 +56,12 @@ libraryDependencies += "com.github.erxes" % "erxes-android-sdk" % "v1.0.2-alpha2
 ```sbt	
 :dependencies [[com.github.erxes/erxes-android-sdk "v1.0.2-alpha2"]]		
 ```
+
+## Permissions  
+we need permission to access network,send and receive files from file-servers
+```xml
+<uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+<uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+<uses-permission android:name="android.permission.INTERNET" />
+<uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+```
