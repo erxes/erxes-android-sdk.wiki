@@ -40,13 +40,13 @@ public void onClick(View view) {
     config.Start();
 }
 ```
-following example user will log-in to erxes with email wihtout login form
+following example user will log-in to erxes with email without login form
 ```java
 public void onClick(View view) {
     config.Start_login_email("example@email.com");
 }
 ```
-following example user will log-in to erxes with phoneNumber wihtout login form
+following example user will log-in to erxes with phoneNumber without login form
 ```java
 public void onClick(View view) {
     config.Start_login_email("phoneNumber");
