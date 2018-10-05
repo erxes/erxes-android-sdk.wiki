@@ -30,11 +30,6 @@ public class CustomActivity extends AppCompatActivity {
     protected void onCreate(Bundle savedInstanceState) {
         config = Config.getInstance(this);
         config.Init("brand_code","apiHost","subsHost","uploadUrl" );
-        config.Start();
-        // or you can start with 
-        config.Start_login_email("email@example.com");
-        //or 
-        config.Start_login_phone("phonenumber");
     }
 }
 ```
