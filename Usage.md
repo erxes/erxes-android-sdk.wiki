@@ -10,8 +10,11 @@ public class CustomActivity extends AppCompatActivity {
     Config config;
     @Override
     protected void onCreate(Bundle savedInstanceState) {
-        config = Config.getInstance(this);
-        config.Init("brand_code","apiHost","subsHost","uploadUrl" );
+        config = new Config.Builder("brandid")
+                .setApiHost("https://url/graphql")
+                .setSubscriptionHost("wss://url/subscriptions")
+                .setUploadHost("https://url/upload-file")
+                .build(this);
     }
 }
 ```
