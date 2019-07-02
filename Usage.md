@@ -25,15 +25,13 @@ public void onClick(View view) {
     config.Start();
 }
 ```
-following example user will log-in to erxes with email without login form
+If your application has already registered user provide info with this function
+
 ```java
 public void onClick(View view) {
-    config.Start_login_email("example@email.com");
-}
-```
-following example user will log-in to erxes with phoneNumber without login form
-```java
-public void onClick(View view) {
-    config.Start_login_email("phoneNumber");
+    JSONObject customData = new JSONObject();
+    customData.put("firstName","itgel");
+    customData.put("lastName","galt");
+    config.start(email: "info@erxes.co", phone: "88998899", data: customData)
 }
 ```
