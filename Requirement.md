@@ -20,8 +20,11 @@ erxes-android-sdk uses following libraries
         transitive = true
     }
     annotationProcessor 'com.github.bumptech.glide:compiler:4.9.0'
-   
+
+    implementation 'com.mikepenz:iconics-core:3.0.4@aar'
     implementation 'com.google.code.gson:gson:2.8.5'
+    implementation 'com.github.stfalcon:frescoimageviewer:0.5.0'
+    implementation 'com.facebook.fresco:fresco:1.13.0'
 
     compileOnly 'org.jetbrains:annotations:13.0'
     testCompileOnly 'org.jetbrains:annotations:13.0'
