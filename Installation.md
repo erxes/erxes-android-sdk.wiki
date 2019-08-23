@@ -14,7 +14,7 @@ allprojects {
 #### Step 2. Add the dependency
 ```gradle
 dependencies {
-        implementation 'com.github.erxes:erxes-android-sdk:1.0.4'
+        implementation 'com.github.erxes:erxes-android-sdk:1.0.5'
 }
 ```
 ## Installation with Maven
@@ -44,7 +44,7 @@ dependencies {
 ```
 #### Step 2. Add the dependency
 ```sbt
-libraryDependencies += "com.github.erxes" % "erxes-android-sdk" % "1.0.4"	
+libraryDependencies += "com.github.erxes" % "erxes-android-sdk" % "1.0.5"	
 ```
 ## Installation with leiningen
 #### Step 1. Add the JitPack repository to your build file
@@ -54,7 +54,7 @@ libraryDependencies += "com.github.erxes" % "erxes-android-sdk" % "1.0.4"
 ```
 #### Step 2. Add the dependency
 ```sbt	
-:dependencies [[com.github.erxes/erxes-android-sdk "1.0.4"]]		
+:dependencies [[com.github.erxes/erxes-android-sdk "1.0.5"]]		
 ```
 
 ## Permissions  
