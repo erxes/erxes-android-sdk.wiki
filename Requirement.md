@@ -1,5 +1,6 @@
 ## Requirement
 * minSdkVersion is 14
+* Gradle version 5.6 or greater
 ## Dependency graph
 erxes-android-sdk uses following libraries
 ### You must add the library in the app gradle:
