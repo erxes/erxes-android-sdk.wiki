@@ -1,7 +1,7 @@
     
 ## Step 1. Default configuration
 * brandCode - generated unique code of your brand
-* apiHost - erxes-widgets-api server url
+* apiHost - erxes-api server url
 * subsHost - erxes-api subscription url
 * uploadUrl - erxes-api server url
 
