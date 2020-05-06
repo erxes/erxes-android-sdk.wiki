@@ -22,6 +22,7 @@ public class CustomActivity extends AppCompatActivity {
 ## Step 2. Help configuration
 If your server using TLS1.2 and your android application api-level below 21 (Android 5.0), you should use this:
  * ProviderInstaller.installIfNeeded(context);
+
 ```
 ## Step 3. Start chat
 Call a chat with login form
