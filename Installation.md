@@ -69,4 +69,4 @@ we need permission to access network,send and receive files from file-servers
 <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />
 <uses-feature
     android:name="android.hardware.camera"
-    android:required="true" />```
+    android:required="true" />
