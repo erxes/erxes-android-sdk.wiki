@@ -14,7 +14,7 @@ allprojects {
 #### Step 2. Add the dependency
 ```gradle
 dependencies {
-        implementation 'com.github.erxes:erxes-android-sdk:0.12.1'
+        implementation 'com.github.erxes:erxes-android-sdk:0.14.0'
 }
 ```
 ## Installation with Maven
@@ -33,7 +33,7 @@ dependencies {
 <dependency>
    <groupId>com.github.erxes</groupId>
    <artifactId>erxes-android-sdk</artifactId>
-   <version>0.12.1</version>
+   <version>0.14.0</version>
 </dependency>
 ```
 ## Installation with Sbt
@@ -44,7 +44,7 @@ dependencies {
 ```
 #### Step 2. Add the dependency
 ```sbt
-libraryDependencies += "com.github.erxes" % "erxes-android-sdk" % "0.12.1"	
+libraryDependencies += "com.github.erxes" % "erxes-android-sdk" % "0.14.0"	
 ```
 ## Installation with leiningen
 #### Step 1. Add the JitPack repository to your build file
@@ -54,14 +54,19 @@ libraryDependencies += "com.github.erxes" % "erxes-android-sdk" % "0.12.1"
 ```
 #### Step 2. Add the dependency
 ```sbt	
-:dependencies [[com.github.erxes/erxes-android-sdk "0.12.1"]]		
+:dependencies [[com.github.erxes/erxes-android-sdk "0.14.0"]]		
 ```
 
 ## Permissions  
 we need permission to access network,send and receive files from file-servers
 ```xml
-<uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
 <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
 <uses-permission android:name="android.permission.INTERNET" />
 <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
-```
+<uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+<uses-permission android:name="android.permission.RECORD_AUDIO" />
+<uses-permission android:name="android.permission.CAMERA" />
+<uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />
+<uses-feature
+    android:name="android.hardware.camera"
+    android:required="true" />```
