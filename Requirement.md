@@ -15,11 +15,9 @@ erxes-android-sdk uses following libraries
     implementation 'androidx.recyclerview:recyclerview:1.1.0'
     implementation 'androidx.constraintlayout:constraintlayout:1.1.3'
 
-    implementation 'com.apollographql.apollo:apollo-runtime:2.0.3'
-    implementation 'com.apollographql.apollo:apollo-android-support:2.0.3'
-    implementation 'com.apollographql.apollo:apollo-rx2-support:2.0.3'
-    implementation 'io.reactivex.rxjava2:rxandroid:2.1.1'
-    implementation 'io.reactivex.rxjava2:rxjava:2.2.19'
+    implementation 'com.apollographql.apollo:apollo-runtime:2.2.3'
+    implementation("com.apollographql.apollo:apollo-rx3-support:2.2.3")
+    implementation 'io.reactivex.rxjava3:rxandroid:3.0.0'
 
     implementation('com.github.bumptech.glide:glide:4.9.0@aar') {
         transitive = true
