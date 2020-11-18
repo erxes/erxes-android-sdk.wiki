@@ -18,6 +18,7 @@ public class CustomActivity extends AppCompatActivity {
     }
 }
 
+```
 ## Step 2. Start chat
 Call a chat with login form
 ```java
