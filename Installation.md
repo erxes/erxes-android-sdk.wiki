@@ -14,7 +14,7 @@ allprojects {
 #### Step 2. Add the dependency
 ```gradle
 dependencies {
-        implementation 'com.github.erxes:erxes-android-sdk:https://jitpack.io/#erxes/erxes-android-sdk'
+        implementation 'com.github.erxes:erxes-android-sdk:(https://jitpack.io/#erxes/erxes-android-sdk)'
 }
 ```
 ## Installation with Maven
