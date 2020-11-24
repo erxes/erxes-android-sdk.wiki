@@ -1,6 +1,6 @@
 # 
 ## Installation with Gradle
-{lastest-version} - [![](https://jitpack.io/v/erxes/erxes-android-sdk.svg)](https://jitpack.io/#erxes/erxes-android-sdk)
+[![](https://jitpack.io/v/erxes/erxes-android-sdk.svg)](https://jitpack.io/#erxes/erxes-android-sdk)
 
 #### Step 1. Add the JitPack repository to your build file
 
