@@ -1,24 +1,42 @@
     
 ## Step 1. Default configuration
+
+Opensource version:
 * brandCode - generated unique code of your brand
-* apiHost - erxes-api server url
-* subsHost - erxes-api subscription url
-* uploadUrl - erxes-api server url
+* erxesApiUrl - erxes-api url
 
 ```java
 public class CustomActivity extends AppCompatActivity {
     Config config;
     @Override
     protected void onCreate(Bundle savedInstanceState) {
-        config = new Config.Builder("brandid")
-                .setApiHost("https://apiUrl/graphql")
-                .setSubscriptionHost("wss://apiUrl/subscriptions")
-                .setUploadHost("https://apiUrl/upload-file")
+        config = new Config
+                .Builder(brandCode)
+                .setApiHost(apiHost)
                 .build(this);
     }
 }
 
 ```
+
+Saas version:
+* brandCode - generated unique code of your brand
+* companyName - Your registered company name
+
+```java
+public class CustomActivity extends AppCompatActivity {
+    Config config;
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        config = new Config
+                .Builder(brandCode)
+                .setOrganizationName(companyName)
+                .build(this);
+    }
+}
+
+```
+
 ## Step 2. Start chat
 Call a chat with login form
 ```java
@@ -30,9 +48,16 @@ If your application has already registered user provide info with this function
 
 ```java
 public void onClick(View view) {
-    JSONObject customData = new JSONObject();
-    customData.put("firstName","itgel");
-    customData.put("lastName","galt");
-    config.start(email: "info@erxes.co", phone: "88998899", data: customData)
+    JSONObject jsonObject = new JSONObject();
+    try {
+        jsonObject.put("email","itgel.g@nmtec.co");
+        jsonObject.put("phone","95376446");
+        jsonObject.put("name","itgel");
+    } catch (JSONException e) {
+        e.printStackTrace();
+    }
+    
+    String customData = String.valueOf(jsonObject);
+    config.Start(customData);
 }
 ```
