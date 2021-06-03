@@ -50,8 +50,8 @@ If your application has already registered user provide info with this function
 public void onClick(View view) {
     JSONObject jsonObject = new JSONObject();
     try {
-        jsonObject.put("email","itgel.g@nmtec.co");
-        jsonObject.put("phone","95376446");
+        jsonObject.put("email","example@gmail.com");
+        jsonObject.put("phone","99887766");
         jsonObject.put("name","itgel");
     } catch (JSONException e) {
         e.printStackTrace();
